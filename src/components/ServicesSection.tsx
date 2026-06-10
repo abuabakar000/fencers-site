@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { LeadData, getLeadData } from "@/data/leads";
 import {
-  Waves,
-  Droplets,
-  Flame,
+  Fence,
+  Shield,
+  Hammer,
   Wrench,
-  Bath,
-  ArrowDownToLine
+  Lock,
+  Paintbrush
 } from "lucide-react";
 
 export default function ServicesSection({ leadData: passedLeadData }: { leadData?: LeadData }) {
@@ -15,34 +15,34 @@ export default function ServicesSection({ leadData: passedLeadData }: { leadData
 
   const services = [
     {
-      title: leadData.services?.[0]?.title || "Roof Inspections",
-      desc: leadData.services?.[0]?.desc || "Spot potential issues early. We perform detailed assessments of shingles, flashing, and structural integrity.",
-      icon: <Waves strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[0]?.title || "Wood Fence Installation",
+      desc: leadData.services?.[0]?.desc || "Traditional privacy, picket, and post-and-rail fences crafted from premium cedar, redwood, and pressure-treated wood.",
+      icon: <Hammer strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[1]?.title || "Leak Repair",
-      desc: leadData.services?.[1]?.desc || "Identify and seal roof leaks instantly to prevent water damage and protect your structural timber.",
-      icon: <Droplets strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[1]?.title || "Vinyl & PVC Fencing",
+      desc: leadData.services?.[1]?.desc || "Low-maintenance, weather-resistant privacy and decorative vinyl fencing designs that stand the test of time.",
+      icon: <Fence strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[2]?.title || "Complete Replacement",
-      desc: leadData.services?.[2]?.desc || "Premium, long-lasting roofing systems tailored to your home's unique architectural design.",
-      icon: <Flame strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[2]?.title || "Aluminum & Ornamental Metal",
+      desc: leadData.services?.[2]?.desc || "Elegant, high-strength aluminum and wrought-iron style fencing, perfect for safety, security, and landscape accenting.",
+      icon: <Shield strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[3]?.title || "Storm Damage Care",
-      desc: leadData.services?.[3]?.desc || "24/7 emergency response, shingle patching, and heavy-duty tarping after severe weather.",
+      title: leadData.services?.[3]?.title || "Chain Link & Utility Fencing",
+      desc: leadData.services?.[3]?.desc || "Cost-effective, highly durable galvanized and color-coated chain-link systems for residential and commercial security.",
+      icon: <Fence strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+    },
+    {
+      title: leadData.services?.[4]?.title || "Gates & Automated Entry",
+      desc: leadData.services?.[4]?.desc || "Custom walk gates, secure driveway access, automated gate openers, and advanced access control integration.",
+      icon: <Lock strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+    },
+    {
+      title: leadData.services?.[5]?.title || "Fence Repair & Restoration",
+      desc: leadData.services?.[5]?.desc || "Comprehensive repairs including leaning post replacement, broken rail repair, gate alignment, power washing, and protective staining.",
       icon: <Wrench strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
-    },
-    {
-      title: leadData.services?.[4]?.title || "Gutter Installation",
-      desc: leadData.services?.[4]?.desc || "Custom seamless gutter systems engineered to safely divert water away from your foundation.",
-      icon: <Bath strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
-    },
-    {
-      title: leadData.services?.[5]?.title || "Proactive Maintenance",
-      desc: leadData.services?.[5]?.desc || "Extend the lifespan of your roof by clearing debris, moss, and sealing wear-and-tear.",
-      icon: <ArrowDownToLine strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     }
   ];
   return (
@@ -57,8 +57,8 @@ export default function ServicesSection({ leadData: passedLeadData }: { leadData
         <div className="absolute inset-0 bg-gradient-to-b from-[#07090c] via-transparent to-[#07090c] z-10"></div>
 
         <Image
-          src="/service-section.webp"
-          alt="Premium Home Services"
+          src="/services.webp"
+          alt="Premium Fencing Services"
           fill
           className="object-cover object-right grayscale-[15%] contrast-125"
           priority
@@ -83,18 +83,18 @@ export default function ServicesSection({ leadData: passedLeadData }: { leadData
           </div>
 
           <h2 className="text-[38px] md:text-5xl font-light text-white leading-[1.1] tracking-tight mb-6">
-            Expert Care for Your <br />
+            Expert Craftsmanship for Your <br />
             <span
               style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }}
               className={`${leadData.slug === "default" ? "text-amber-500" : ""} font-medium`}
             >
-              Home's Systems.
+              Boundaries & Security.
             </span>
           </h2>
 
           <p className="text-zinc-400 text-[15px] font-light leading-relaxed max-w-lg">
-            From quick fixes to full installations, we provide reliable,
-            professional solutions with unmatched attention to detail.
+            From new fence installations to custom automated gates and repairs, we provide reliable,
+            professional boundary solutions with unmatched attention to detail.
           </p>
         </div>
 

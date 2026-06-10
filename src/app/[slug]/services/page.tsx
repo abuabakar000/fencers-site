@@ -7,16 +7,16 @@ import MapSection from "@/components/MapSection";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getLeadData } from "@/data/leads";
-import { 
-  Waves, 
-  Droplets, 
-  Flame, 
-  Wrench, 
-  Bath, 
-  ArrowDownToLine,
+import {
+  Fence,
+  Shield,
+  Hammer,
+  Wrench,
+  Lock,
+  Paintbrush,
+  Sparkles,
+  Brush,
   CheckCircle2,
-  Trash2,
-  Activity,
   ArrowRight
 } from "lucide-react";
 
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const leadData = getLeadData(slug);
   return {
     title: `Premium Services | ${leadData.title}`,
-    description: `Explore professional roofing services offered by ${leadData.title}.`,
+    description: `Explore professional fencing services offered by ${leadData.title}.`,
     icons: {
       icon: leadData.logo || "/logo.png",
     }
@@ -34,99 +34,99 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 const detailedServices = [
   {
-    id: "roof-inspection",
-    title: "Roof Inspections & Assessments",
-    icon: <Waves strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Spot issues before they become expensive problems. We provide thorough assessments of shingle condition, flashing integrity, and potential leak points.",
+    id: "wood-fencing",
+    title: "Wood Fence Installation",
+    icon: <Hammer strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Traditional privacy, picket, and post-and-rail fences crafted from premium cedar, redwood, and pressure-treated wood.",
     features: [
-      "Drone roof surveys",
-      "Acoustic water detection",
-      "Storm damage reports",
-      "Structural integrity checks"
+      "Premium cedar & redwood",
+      "Privacy & picket styles",
+      "Custom gate fabrication",
+      "Post setting in concrete"
     ]
   },
   {
-    id: "leak-repair",
-    title: "Precision Roof Leak Repair",
-    icon: <Droplets strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Water intrusion can cause rapid, catastrophic damage to structural timber and ceilings. We identify and seal roof leaks instantly.",
+    id: "vinyl-fencing",
+    title: "Vinyl & PVC Fencing",
+    icon: <Fence strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Low-maintenance, weather-resistant privacy and decorative vinyl fencing designs that stand the test of time.",
     features: [
-      "Acoustic moisture mapping",
-      "Emergency flashing seals",
-      "Drip tracing & sealing",
-      "Weather-resilient materials"
+      "Low-maintenance PVC",
+      "Privacy & semi-privacy",
+      "Color options available",
+      "Lifetime durability"
     ]
   },
   {
-    id: "roof-replacement",
-    title: "Complete Roof Replacement",
-    icon: <Flame strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Protect your investment with a premium, long-lasting roofing system. We install high-grade shingles, metal roofs, and flat systems built to last.",
+    id: "metal-fencing",
+    title: "Aluminum & Metal Fencing",
+    icon: <Shield strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Elegant, high-strength aluminum and wrought-iron style fencing, perfect for safety, security, and landscape accenting.",
     features: [
-      "Architectural shingles",
-      "Metal & flat roof options",
-      "Underlayment upgrades",
-      "LIFETIME craftsmanship warranty"
+      "Rust-resistant aluminum",
+      "Ornamental design choices",
+      "Pool safety compliant",
+      "Heavy-duty security gates"
     ]
   },
   {
-    id: "storm-damage",
-    title: "Storm Damage & Emergency Tarping",
+    id: "chainlink-fencing",
+    title: "Chain Link & Utility Fencing",
+    icon: <Fence strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Cost-effective, highly durable galvanized and color-coated chain-link systems for residential and commercial security.",
+    features: [
+      "Galvanized steel mesh",
+      "Black/green vinyl coating",
+      "Commercial & residential grade",
+      "Affordable boundary line"
+    ]
+  },
+  {
+    id: "gates-automation",
+    title: "Gates & Automated Entry",
+    icon: <Lock strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Custom walk gates, secure driveway access, automated gate openers, and advanced access control integration.",
+    features: [
+      "Driveway swing & slide gates",
+      "Automated gate operators",
+      "Keypad & remote entry",
+      "Intercom access setups"
+    ]
+  },
+  {
+    id: "repair-restoration",
+    title: "Fence Repair & Restoration",
     icon: <Wrench strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "After severe weather, immediate protection is critical. Our 24/7 team responds rapidly to secure your roof and prevent further water intrusion.",
+    desc: "Comprehensive repairs including leaning post replacement, broken rail repair, gate alignment, power washing, and protective staining.",
     features: [
-      "24/7 emergency response",
-      "Heavy-duty shrink wrapping",
-      "Hole patching & sealing",
-      "Insurance claim documentation"
+      "Post replacement & bracing",
+      "Gate alignment & latch fix",
+      "Power washing & cleaning",
+      "Premium UV-resistant stains"
     ]
   },
   {
-    id: "gutter-installation",
-    title: "Premium Gutter Systems",
-    icon: <Bath strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Improper drainage destroys foundations. We engineer and install custom seamless gutter systems designed to divert water safely.",
+    id: "commercial-fencing",
+    title: "Commercial Security Fencing",
+    icon: <Sparkles strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Heavy-duty perimeter security fencing, temporary construction panels, and high-security access gates for commercial properties.",
     features: [
-      "Seamless aluminum gutters",
-      "Heavy-duty leaf guards",
-      "Custom downspout routing",
-      "Debris clearing & cleaning"
+      "Industrial grade materials",
+      "Barbed & razor wire options",
+      "Automated commercial gates",
+      "Construction temp fencing"
     ]
   },
   {
-    id: "roof-maintenance",
-    title: "Proactive Roof Maintenance",
-    icon: <ArrowDownToLine strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Extend the lifespan of your roof by decades. We clear damaging moss, clean out gutters, and secure loose components before they fail.",
+    id: "custom-design",
+    title: "Custom Fence Styles",
+    icon: <Brush strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Tailored fencing solutions combining different materials, custom post caps, integrated lighting, and unique architectural designs.",
     features: [
-      "Moss & algae treatments",
-      "Debris & leaf clearing",
-      "Flashing re-securing",
-      "Annual maintenance reports"
-    ]
-  },
-  {
-    id: "attic-ventilation",
-    title: "Attic Ventilation & Insulation",
-    icon: <Trash2 strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Poor airflow cooks shingles and causes dangerous ice dams. We calibrate and install balanced intake and exhaust ventilation systems.",
-    features: [
-      "Ridge vent installation",
-      "Soffit ventilation tuning",
-      "Attic fan diagnostics",
-      "Ice dam prevention setup"
-    ]
-  },
-  {
-    id: "skylight-services",
-    title: "Skylight Maintenance & Care",
-    icon: <Activity strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Bring natural light into your home without worrying about leaks. We install, seal, and repair premium energy-efficient skylights.",
-    features: [
-      "Leak-proof flashing kits",
-      "Energy-star glass upgrades",
-      "Condensation diagnostics",
-      "Custom roof window installs"
+      "Mixed material modern style",
+      "Integrated LED post lighting",
+      "Custom wood carving/styling",
+      "Horizontal slat designs"
     ]
   }
 ];
@@ -166,9 +166,9 @@ export default async function ServicesPage({ params }: { params: Promise<{ slug:
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden border-b border-zinc-800/60">
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image 
-            src="/service-page-hero.webp"
+            src="/services.webp"
             fill
-            alt="Premium Home Services"
+            alt="Premium Fencing Services"
             className="object-cover object-center opacity-30 mix-blend-overlay"
             priority
           />
@@ -206,12 +206,12 @@ export default async function ServicesPage({ params }: { params: Promise<{ slug:
               }}
               className={`${leadData.slug === "default" ? "text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-500" : ""} font-medium`}
             >
-              Every System.
+              Every Boundary.
             </span>
           </h1>
           
           <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-            From emergency storm response to full architectural roof replacements, we deliver unparalleled craftsmanship and reliability across every facet of roofing.
+            From residential privacy fencing to custom automated security gates and repairs, we deliver unparalleled craftsmanship and reliability across every perimeter project.
           </p>
         </div>
       </section>

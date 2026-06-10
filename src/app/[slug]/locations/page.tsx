@@ -23,27 +23,27 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 const locations = [
   {
     name: "Metropolis Downtown",
-    desc: "24/7 rapid response for high-rise commercial and luxury residential roofing in the downtown core.",
+    desc: "Premium boundary styling, metal fence installation, and custom entry gate solutions for luxury residential and commercial properties in the downtown core.",
     icon: <Building2 strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Commercial Roofing", "High-Rise Specialists", "Emergency Response"]
+    features: ["Commercial Security", "Metal Gates", "Boundary Styling"]
   },
   {
     name: "North Hills Estates",
-    desc: "Complete roofing installations, architectural shingle routing, and premium gutter upgrades.",
+    desc: "Complete wood and vinyl fence installations, custom post setting, gate fabrication, and protective staining.",
     icon: <Home strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Premium Shingles", "Custom Roofs", "Gutter Integration"]
+    features: ["Wood Fencing", "Vinyl Privacy", "Custom Gates"]
   },
   {
     name: "Westside Valley",
-    desc: "Expert leak detection, skylight integrations, and comprehensive roof diagnostics.",
+    desc: "Expert perimeter consulting, chain link fence repairs, and automated driveway gate tuneups.",
     icon: <Navigation strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Leak Detection", "Skylight Installs", "Routine Maintenance"]
+    features: ["Gate Alignment", "Chain Link", "Perimeter Consulting"]
   },
   {
     name: "Southpoint County",
-    desc: "Advanced attic ventilation diagnostics, flashing repair, and reliable local roofing solutions.",
+    desc: "Fence repairs, post replacement and bracing, and reliable local gate/fence diagnostics.",
     icon: <MapPin strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Ventilation Care", "Flashing Repair", "Emergency Tarping"]
+    features: ["Post Replacement", "Latch Alignment", "Diagnostics"]
   }
 ];
 
@@ -114,7 +114,7 @@ export default async function LocationsPage({ params }: { params: Promise<{ slug
           </h1>
           
           <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-            We bring our high-end, master roofing services directly to your doorstep across the entire metropolitan region and surrounding counties.
+            We bring our high-end, master fencing services directly to your doorstep across the entire metropolitan region and surrounding counties.
           </p>
         </div>
       </section>
@@ -149,7 +149,7 @@ export default async function LocationsPage({ params }: { params: Promise<{ slug
               </h2>
 
               <p className="text-zinc-400 text-base md:text-lg lg:text-xl font-light leading-relaxed max-w-xl">
-                Our local workshop is the heart of our operation. It's where our master roofers prep for every mission to ensure your home gets the elite care it deserves.
+                Our local workshop is the heart of our operation. It's where our master fence builders prep for every project to ensure your property gets the elite boundary solutions it deserves.
               </p>
             </div>
 
@@ -183,7 +183,7 @@ export default async function LocationsPage({ params }: { params: Promise<{ slug
                     </h3>
 
                     <div className="flex flex-col gap-4">
-                      {["Local Dispatch", "Master Roofers Only"].map((item, i) => (
+                      {["Local Dispatch", "Master Fence Builders Only"].map((item, i) => (
                         <div key={i} className="flex items-center gap-3">
                           <div 
                             style={{ backgroundColor: leadData.slug === "default" ? "" : leadData.primaryColor }}

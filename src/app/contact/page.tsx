@@ -7,8 +7,8 @@ import ContactFormSection from "@/components/ContactFormSection";
 import { defaultLead } from "@/data/leads";
 
 export const metadata = {
-  title: "Schedule Service | Elite Roofing",
-  description: "Contact us today to schedule your premium roofing service. We offer 24/7 emergency response and expert solutions.",
+  title: "Schedule Service | Elite Landscaping",
+  description: "Contact us today to schedule your premium landscaping service. We offer reliable, expert outdoor design and maintenance solutions.",
 };
 
 export default function ContactPage() {
@@ -21,9 +21,9 @@ export default function ContactPage() {
         <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden border-b border-zinc-800/60">
           <div className="absolute inset-0 z-0 pointer-events-none">
             <Image 
-              src="/contact-hero.png"
+              src="/service-section.webp"
               fill
-              alt="Schedule Roofing Service"
+              alt="Schedule Landscaping Service"
               className="object-cover object-center opacity-20 mix-blend-overlay"
               priority
             />
@@ -44,7 +44,7 @@ export default function ContactPage() {
             </h1>
             
             <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-              Ready to experience the Elite Roofing difference? Contact us today to secure your priority appointment with our master technicians.
+              Ready to experience the Elite Landscaping difference? Contact us today to secure your priority appointment with our master design and care experts.
             </p>
           </div>
         </section>

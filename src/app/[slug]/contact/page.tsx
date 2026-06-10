@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const leadData = getLeadData(slug);
   return {
     title: `Contact Us | ${leadData.title}`,
-    description: `Get in touch with ${leadData.title} for professional roofing services.`,
+    description: `Get in touch with ${leadData.title} for professional landscaping services.`,
     icons: {
       icon: leadData.logo || "/logo.png",
     }
@@ -31,9 +31,9 @@ export default async function ContactPage({ params }: { params: Promise<{ slug: 
         <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden border-b border-zinc-800/60">
           <div className="absolute inset-0 z-0 pointer-events-none">
             <Image 
-              src="/contact-hero.png"
+              src="/service-section.webp"
               fill
-              alt="Schedule Roofing Service"
+              alt="Schedule Landscaping Service"
               className="object-cover object-center opacity-20 mix-blend-overlay"
               priority
             />
@@ -76,7 +76,7 @@ export default async function ContactPage({ params }: { params: Promise<{ slug: 
             </h1>
             
             <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-              Ready to experience the {leadData.title} difference? Contact us today to secure your priority appointment with our master technicians.
+              Ready to experience the {leadData.title} difference? Contact us today to secure your priority appointment with our master design and care experts.
             </p>
           </div>
         </section>

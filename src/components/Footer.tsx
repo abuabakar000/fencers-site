@@ -7,12 +7,12 @@ export default function Footer({ leadData: passedLeadData }: { leadData?: LeadDa
   const leadData = passedLeadData || getLeadData();
 
   const defaultServicesList = [
-    "Drain Cleaning",
-    "Leak Repair",
-    "Water Heater Services",
-    "Pipe Repair & Replacement",
-    "Fixture Installation",
-    "Sump Pump Services"
+    "Wood Fence Installation",
+    "Vinyl & PVC Fencing",
+    "Aluminum & Metal Fences",
+    "Chain Link & Utility Fences",
+    "Gates & Automated Entry",
+    "Fence Repair & Restoration"
   ];
 
   const footerServices = leadData.services && leadData.services.length > 0
@@ -51,7 +51,7 @@ export default function Footer({ leadData: passedLeadData }: { leadData?: LeadDa
             
             {/* Ambient/brand text dynamically tailored */}
             <p className="text-zinc-400 font-light leading-relaxed mb-8 max-w-sm">
-              Reliable mechanical solutions, whenever you need them. We&apos;re here 24/7.
+              Reliable fencing solutions, whenever you need them. We&apos;re here 24/7.
             </p>
             
             <div className="flex flex-col gap-4">

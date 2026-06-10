@@ -32,15 +32,15 @@ export interface LeadData {
 
 export const defaultLead: LeadData = {
   slug: "default",
-  title: "Elite Roofing",
+  title: "Elite Fencing",
   logo: "/logo.png",
   primaryColor: "#84cc16",
   phone: "(306) 555-0123",
   address: "Your City, State & Surrounding Areas",
-  email: "service@eliteroofing.com",
-  heroHeading: "Honest Craftsmanship for Your Roof",
+  email: "service@elitefencing.com",
+  heroHeading: "Honest Craftsmanship for Your Property",
   highlightWord: "Craftsmanship",
-  heroSubtext: "Experience master-level craftsmanship and rapid response times. From emergency repairs to comprehensive installations, we provide the elite roofing solutions your home deserves.",
+  heroSubtext: "Experience master-level craftsmanship and durable fence designs. From privacy fences and decorative wood/vinyl to secure gates and boundary styling, we provide the elite fencing solutions your property deserves.",
   trustRating: "4.9",
   customerCount: "500+",
   hours: {
