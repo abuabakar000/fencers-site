@@ -6,7 +6,7 @@ import ProcessSection from "@/components/ProcessSection";
 import MapSection from "@/components/MapSection";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { getLeadData } from "@/data/leads";
+import { getLeadData, leads } from "@/data/leads";
 import {
   Fence,
   Shield,
@@ -19,6 +19,12 @@ import {
   CheckCircle2,
   ArrowRight
 } from "lucide-react";
+
+export async function generateStaticParams() {
+  return Object.keys(leads).map((slug) => ({
+    slug,
+  }));
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
